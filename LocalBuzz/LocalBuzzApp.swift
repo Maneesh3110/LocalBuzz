@@ -2,8 +2,6 @@
 //  LocalBuzzApp.swift
 //  LocalBuzz
 //
-//  Created by Yanala Maneesh Reddy on 10/02/26.
-//
 
 import SwiftUI
 
