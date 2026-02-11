@@ -8,7 +8,7 @@ import Foundation
 enum AppConstants {
     // MARK: - News API
     // Replace with your actual NewsAPI key from https://newsapi.org
-    static let newsAPIKey = "7d9d3d2a49d74284a730bfb9921e1c83"
+    static let newsAPIKey = "YOUR_API_KEY"
     static let newsAPIBaseURL = "https://newsapi.org/v2"
 
     // MARK: - Defaults
